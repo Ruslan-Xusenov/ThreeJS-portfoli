@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Full-Stack Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loader">
+      <div class="loader-content">
+        <div class="loader-code">&lt;developer_mode /&gt;</div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- WebGL Canvas -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- UI Overlay -->
+    <div id="ui-overlay">
+      <header class="header">
+        <div class="logo">
+          <span class="logo-bracket">{</span> dev <span class="logo-bracket">}</span>
+        </div>
+        <div class="header-info">
+          A COLLECTION OF<br/>
+          WEB GRAPHIC EXPERIMENTS<br/>
+          BY FULL-STACK DEVELOPER
+        </div>
+      </header>
+
+      <!-- Giant Menu (p5aholic style) with inline drop-downs -->
+      <nav class="giant-menu">
+        <div class="menu-item" data-id="about">
+          <div class="menu-header">
+            <div class="menu-text">ABOUT ME</div>
+            <div class="menu-num">01</div>
+          </div>
+          <div class="menu-content">
+            <div class="menu-content-inner">
+              <p class="about-text">Men Full-Stack dasturchiman. Zamonaviy veb-texnologiyalar yordamida tezkor, ishonchli va chiroyli platformalar yarataman.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-id="skills">
+          <div class="menu-header">
+            <div class="menu-text">TECH SKILLS</div>
+            <div class="menu-num">02</div>
+          </div>
+          <div class="menu-content">
+            <div class="menu-content-inner">
+              <p class="skills-text">JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, Django, PostgreSQL, Docker, Three.js (WebGL).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-id="projects">
+          <div class="menu-header">
+            <div class="menu-text">PROJECTS</div>
+            <div class="menu-num">03</div>
+          </div>
+          <div class="menu-content">
+            <div class="menu-content-inner">
+              <div class="project-list inline-list">
+                <a href="https://edushare.uz" target="_blank" class="project-item">
+                  <span class="p-name">edushare.uz</span>
+                  <span class="p-desc">Ta'lim platformasi</span>
+                </a>
+                <a href="https://kafe-omborxona.ruslandev.uz" target="_blank" class="project-item">
+                  <span class="p-name">kafe-omborxona</span>
+                  <span class="p-desc">Kafening omborxona tizimi</span>
+                </a>
+                <a href="https://imanturizm.uz" target="_blank" class="project-item">
+                  <span class="p-name">imanturizm.uz</span>
+                  <span class="p-desc">Turizm agentligi sayti</span>
+                </a>
+                <a href="https://piyolamarket.uz" target="_blank" class="project-item">
+                  <span class="p-name">piyolamarket.uz</span>
+                  <span class="p-desc">Atir do'koni platformasi</span>
+                </a>
+                <a href="https://nextmarket.uz" target="_blank" class="project-item">
+                  <span class="p-name">nextmarket.uz</span>
+                  <span class="p-desc">Navoiy viloyatidagi magazin sayti</span>
+                </a>
+                <a href="https://komissar125.ru" target="_blank" class="project-item">
+                  <span class="p-name">komissar125.ru</span>
+                  <span class="p-desc">Frilans xizmatlar sayti</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-id="contact">
+          <div class="menu-header">
+            <div class="menu-text">CONTACT</div>
+            <div class="menu-num">04</div>
+          </div>
+          <div class="menu-content">
+            <div class="menu-content-inner">
+              <div class="contact-info inline-contact">
+                <div class="c-item">
+                  <span class="c-label">Telegram:</span>
+                  <a href="https://t.me/Ruslan_Xusenov" target="_blank" class="c-val">@Ruslan_Xusenov</a>
+                </div>
+                <div class="c-item">
+                  <span class="c-label">Telefon:</span>
+                  <a href="tel:+998886288822" class="c-val">+998 88 628 88 22</a>
+                </div>
+                <div class="c-item">
+                  <span class="c-label">GitHub:</span>
+                  <a href="https://github.com/Ruslan-Xusenov" target="_blank" class="c-val">github.com/Ruslan-Xusenov</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <footer class="footer">
+        <div class="scroll-hint">Hover to interact</div>
+        <div class="social-links">
+          <a href="https://github.com/Ruslan-Xusenov" target="_blank">GH</a>
+          <a href="https://t.me/Ruslan_Xusenov" target="_blank">TG</a>
+          <a href="tel:+998886288822">PH</a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
