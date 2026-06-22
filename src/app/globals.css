@@ -1,0 +1,40 @@
+:root {
+  --bg-primary: #030308;
+  --bg-secondary: #0a0a14;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0b0;
+  
+  --accent-cyan: #00f0ff;
+  --accent-purple: #8a2be2;
+  --accent-magenta: #ff00ff;
+
+  --font-main: var(--font-inter), sans-serif;
+  --font-heading: var(--font-space), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  overflow: hidden; /* Hide scrollbars since we control scroll via 3D/Canvas */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
